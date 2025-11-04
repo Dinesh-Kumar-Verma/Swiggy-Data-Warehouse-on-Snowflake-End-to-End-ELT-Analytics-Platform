@@ -1,4 +1,4 @@
-# Swiggy-Data-Warehouse-on-Snowflake-End-to-End-ELT-Analytics-Platform
+# 💎 Swiggy-Data-Warehouse-on-Snowflake-End-to-End-ELT-Analytics-Platform
 
 ## 📖 Project Overview
 This project demonstrates an **end-to-end data warehouse and analytics solution** built entirely using **Snowflake’s web interface (Snowsight)**.  
@@ -98,8 +98,6 @@ This model enables fast analytical queries, easy drill-downs, and a single sourc
 | 📊 **Snowsight Dashboards** | Create KPI dashboards directly in Snowflake |
 
 ---
-
-## 📂 Repository Structure
 
 ## 🙏 Acknowledgement
 
