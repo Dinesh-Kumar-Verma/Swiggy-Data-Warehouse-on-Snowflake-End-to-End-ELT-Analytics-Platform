@@ -99,6 +99,34 @@ This model enables fast analytical queries, easy drill-downs, and a single sourc
 
 ---
 
+## 📂 Repository Structure
+
+```
+Swiggy-Data-Warehouse-on-Snowflake-End-to-End-ELT-Analytics-Platform/
+│
+├── dataset/
+│
+├── docs/
+│
+├── README.md                       // Project overview, architecture, and documentation.
+│
+└── scripts/
+    ├── 01 Create DB + Schema.sql      // ELT script for creating Database and Schema
+    ├── 02 Location Entity.sql        // ELT script for Location data.
+    ├── 03_Restaurant_Entity.sql      // ELT script for Restaurant data.
+    ├── 04 Customer Entity.sql        // ELT script for Customer data.
+    ├── 05 Customer Address Entity .sql // ELT script for Customer Address data.
+    ├── 06 Menu Entity.sql            // ELT script for Menu data.
+    ├── 07 Delivery Agent Entity.sql  // ELT script for Delivery Agent data.
+    ├── 08_Delivery_Entity.sql        // ELT script for Delivery data.
+    ├── 09 Orders Entity.sql          // ELT script for Order data.
+    ├── 10 Order Item Entity.sql      // ELT script for Order Item data.
+    ├── 12 Order Item Fact.sql        // Script to build the final Order Item fact table.
+    ├── 13 KPI Vies.sql               // Script to build KPI views.
+    └── Swiggy_streamlit_dashoard.py  // Python code for the Streamlit visualization dashboard.
+
+```
+
 ## 🙏 Acknowledgement
 
 Inspired by Data Engineering Simplified (YouTube) and guided by the principles of structured analytics, this project serves as a professional demonstration of data engineering and analytical design using Snowflake.
